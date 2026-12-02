@@ -4,8 +4,6 @@ Traducción no oficial al español de España de Yarudora Series Vol. 1: Double 
 
 Versión del parche: v1.0 · Fecha: 2026-12-02
 
-Antes y después
-
 Versión 1.0. Todo el juego está traducido e insertado y se ha probado en emulador. Si encuentras algún error, abre una issue (hay una plantilla en docs/) y se corregirá en una versión posterior.
 Qué incluye
 
